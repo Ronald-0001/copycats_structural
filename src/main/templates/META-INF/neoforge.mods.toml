@@ -70,3 +70,19 @@ config="${mod_id}.mixins.json"
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
+
+# Create
+[[dependencies.${mod_id}]]
+modId="create"
+type="required"
+versionRange="[6.0.10,6.1.0)"
+ordering="AFTER"
+side="BOTH"
+
+# Copycats+
+[[dependencies.${mod_id}]]
+modId="copycats"
+type="required"
+versionRange="[3.0.11,4.0.0)"
+ordering="AFTER"
+side="BOTH"
